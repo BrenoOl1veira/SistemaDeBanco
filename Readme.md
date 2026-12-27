@@ -11,7 +11,7 @@ Internet banking simplificado que roda no terminal, feito para praticar C.
 
 ## Como executar
 
-O código foi escrito para Windows. Com o GCC (MinGW) instalado:
+Com o GCC instalado (no Windows, use o MinGW):
 
 ```bash
 gcc "Main Internet Banking.c" -o banco
