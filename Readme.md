@@ -1,3 +1,19 @@
-Projeto realizado para teste de conhecimento
+# Sistema de Banco em C
 
-O projeto é basicamente um sistema de banco, onde é possivel realizar a criação da conta, login e as funçoes de um banco como por exemplo Deposito de uma conta para outra, Consulta de extrato, e saque.
+Internet banking simplificado que roda no terminal, feito para praticar C.
+
+## Recursos
+
+- Criação de conta com validação de CPF e senha
+- Login
+- Depósito, saque e transferência entre contas
+- Extrato na tela e em arquivo de texto
+
+## Como executar
+
+O código foi escrito para Windows. Com o GCC (MinGW) instalado:
+
+```bash
+gcc "Main Internet Banking.c" -o banco
+./banco
+```
